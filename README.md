@@ -5868,6 +5868,11 @@ and checking the program's stdout, stderr, and exit code.
    [cargo-watch](https://github.com/watchexec/cargo-watch) with `cargo install
    cargo-watch` and running `just watch test`.
 
+   The `lrun`, `ltest`, and `lcheck` Cargo commands used by the development
+   recipes are provided by [`cargo-limit`](https://crates.io/crates/cargo-limit).
+   Install it with `cargo install cargo-limit`, or run `just install-dev-deps`
+   to install it with the other development tools.
+
 4. Add a failing test for your feature. Most of the time this will be an
    integration test which exercises the feature end-to-end. Look for an
    appropriate file to put the test in
